@@ -62,6 +62,7 @@ body {
 .content-section {
     padding: 4rem var(--mobile-padding);
     min-height: 60vh;
+
 }
 .section-header {
     display: flex;
@@ -331,7 +332,7 @@ input:checked + .slider:before { transform: translateX(26px); }
 
 .hero-text p {
     font-size: 1rem;
-    color: var(--secondary-text);
+    color: rgb(226, 231, 234);
     line-height: 1.7;
     max-width: 600px; /* Increased max-width for centered layout */
     margin: 1.5rem auto 2rem auto;
@@ -975,6 +976,7 @@ input:checked + .slider:before { transform: translateX(26px); }
     position: relative; 
     max-width: 800px; 
     margin: 3rem auto 0; 
+    
 }
 .experience-timeline::after { 
     content: ''; 
@@ -2405,4 +2407,298 @@ body.light-mode .timeline-item:hover .timeline-description-box {
     .blog-layout-grid {
         grid-template-columns: 2fr 1fr;
     }
+}
+/* =================================================
+MOBILE VIEW OPTIMIZATION ONLY
+Applies only for screens <= 600px
+================================================= */
+
+@media screen and (max-width:600px){
+
+/* Prevent horizontal scrolling */
+
+body{
+overflow-x:hidden;
+}
+
+img{
+max-width:100%;
+height:auto;
+display:block;
+}
+
+
+/* HERO SECTION */
+
+.hero{
+min-height:100vh;
+padding:4rem 1rem 2rem 1rem;
+}
+
+.hero::before{
+background-position:center;
+opacity:0.45;
+}
+
+.hero-text h1{
+font-size:2.2rem;
+}
+
+.hero-text .subtitle{
+font-size:1.1rem;
+}
+
+.hero-text p{
+font-size:0.95rem;
+}
+about-me-grid{
+display:flex;
+flex-direction:column;
+align-items:center;
+}
+
+.profile-sidebar{
+width:100%;
+max-width:320px;
+margin:0 auto 1.5rem auto;
+padding:1.5rem 1rem;
+}
+
+.profile-picture{
+width:130px;
+height:130px;
+margin:0 auto 1rem auto;
+display:block;
+}
+
+.profile-name{
+font-size:1.4rem;
+}
+
+.profile-title{
+font-size:0.9rem;
+}
+
+.social-links{
+margin-top:0.5rem;
+}
+
+
+
+.profile-picture{
+  
+width:120px;
+height:120px;
+}
+
+
+/* SKILLS SECTION */
+
+.skills-icon-strip{
+height:32px;
+}
+
+.skill-icon{
+height:32px;
+}
+
+.custom-skills-strip{
+gap:0.4rem;
+}
+
+.skills-grid-final{
+grid-template-columns:1fr;
+}
+
+
+/* PROJECT CARDS */
+
+.project-image-container{
+aspect-ratio:16/9;
+height:auto;
+}
+
+.project-title{
+font-size:1.1rem;
+}
+
+.project-description{
+font-size:0.9rem;
+}
+
+.project-card{
+margin-bottom:1rem;
+}
+
+
+.resume-container{
+padding:1.2rem;
+margin-top:1rem;
+border-radius:12px;
+}
+
+/* Resume header */
+
+.header-container{
+flex-direction:column;
+align-items:flex-start;
+gap:1rem;
+padding-bottom:1.5rem;
+}
+
+/* Name */
+
+.header-left h1{
+font-size:1.5rem;
+line-height:1.3;
+}
+
+.header-left p{
+font-size:0.95rem;
+}
+
+/* Contact info */
+
+.contact-info{
+width:100%;
+font-size:0.85rem;
+line-height:1.5;
+}
+
+.contact-info a{
+margin-bottom:0.4rem;
+}
+
+/* Section headings */
+
+.resume-section h2{
+font-size:1.3rem;
+margin-bottom:1rem;
+}
+
+/* Project titles */
+
+.item-title{
+font-size:1rem;
+}
+
+/* Skills icons spacing */
+
+.skills-list li{
+font-size:0.9rem;
+}
+
+/* Tech stack tags */
+
+.tech-list li{
+font-size:0.75rem;
+padding:0.2rem 0.6rem;
+}
+
+/* Download button */
+
+.download-button{
+width:100%;
+text-align:center;
+padding:0.8rem;
+font-size:0.95rem;
+}
+
+.header-left h1{
+font-size:1.5rem;
+}
+
+.header-left p{
+font-size:0.9rem;
+}
+
+.contact-info{
+font-size:0.8rem;
+}
+
+
+/* EDUCATION TIMELINE */
+
+.edu-container{
+padding-left:45px;
+margin-bottom:1.5rem;
+}
+
+.edu-content{
+padding:0.9rem;
+}
+
+
+/* CONTACT SECTION */
+
+.contact-grid{
+padding:1rem;
+}
+
+.form-group input,
+.form-group textarea{
+font-size:16px;
+}
+
+.submit-btn{
+font-size:0.95rem;
+}
+
+
+/* BLOG SECTION */
+
+.blog-title{
+font-size:1.25rem;
+}
+
+.blog-excerpt{
+font-size:0.9rem;
+}
+
+.thumbnail-image{
+width:80px;
+height:80px;
+}
+
+
+/* BUTTON TOUCH SIZE */
+
+.btn{
+padding:0.8rem 1.4rem;
+font-size:0.95rem;
+}
+
+.nav-toggle-btn,
+.mobile-nav-close,
+.submit-btn{
+min-height:44px;
+min-width:44px;
+}
+
+
+/* PROJECT GRID */
+
+.projects-grid{
+grid-template-columns:1fr;
+}
+
+
+/* VERY SMALL PHONES */
+
+@media screen and (max-width:360px){
+
+.hero-text h1{
+font-size:1.9rem;
+}
+
+.section-title{
+font-size:1.7rem;
+}
+
+.profile-name{
+font-size:1.4rem;
+}
+
+}
+
 }
